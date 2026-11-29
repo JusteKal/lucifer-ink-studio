@@ -6,7 +6,7 @@ Petit outil pour créer les visuels Instagram du studio Lucifer Ink (Ciney) : pu
 
 En ligne : https://justekal.github.io/lucifer-ink-studio/
 
-Ou en local : ouvrir `Lucifer-Studio.html` dans un navigateur (double-clic). Le fichier contient tout : polices, logo et fonds. Aucune installation ni connexion n'est nécessaire.
+Ou en local : ouvrir `index.html` dans un navigateur (double-clic). Le fichier contient tout : polices, logo et fonds. Aucune installation ni connexion n'est nécessaire.
 
 1. Choisir le format : publication ou story
 2. Choisir un modèle : Annonce, Horaires, Communiqué, Promo / Flash day

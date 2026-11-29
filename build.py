@@ -31,6 +31,6 @@ html = html.replace("/*FONTS*/", fonts)
 html = html.replace("/*STYLE*/", (ROOT / "src/style.css").read_text(encoding="utf8"))
 html = html.replace("/*ASSETS*/", json.dumps({"logo": logo, "bgs": bgs}))
 html = html.replace("/*APP*/", (ROOT / "src/app.js").read_text(encoding="utf8"))
-out = ROOT / "Lucifer-Studio.html"
+out = ROOT / "index.html"
 out.write_text(html, encoding="utf8")
 print(out.name, round(out.stat().st_size / 1e6, 1), "Mo")
