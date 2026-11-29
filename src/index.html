@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucifer Ink — Studio</title>
+<link rel="icon" href="{{LOGO}}">
+<style>/*FONTS*/</style>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div class="app">
+  <aside class="panel">
+    <header class="brand">
+      <img src="{{LOGO}}" alt="" class="brand-mark">
+      <div>
+        <div class="brand-name">Lucifer Ink</div>
+        <div class="brand-sub">Studio de publications</div>
+      </div>
+    </header>
+
+    <section class="group">
+      <h2>Format</h2>
+      <div class="seg" id="format">
+        <button data-v="post">Publication <span>4:5</span></button>
+        <button data-v="story">Story <span>9:16</span></button>
+      </div>
+    </section>
+
+    <section class="group">
+      <h2>Modèle</h2>
+      <ul class="templates" id="templates"></ul>
+    </section>
+
+    <section class="group">
+      <h2>Texte</h2>
+      <div id="fields" class="fields"></div>
+    </section>
+
+    <section class="group">
+      <h2>Fond</h2>
+      <div class="bgs" id="bgs"></div>
+      <label class="upload">
+        <input type="file" id="upload" accept="image/*">
+        Importer une photo
+      </label>
+      <div class="field">
+        <label for="dim">Assombrir</label>
+        <input type="range" id="dim" min="0" max="80" step="1">
+      </div>
+      <div class="field">
+        <label for="shift">Cadrage</label>
+        <input type="range" id="shift" min="-100" max="100" step="1">
+      </div>
+    </section>
+
+    <section class="group">
+      <h2>Habillage</h2>
+      <div class="field">
+        <label for="font">Police des titres</label>
+        <select id="font">
+          <option value="Cinzel">Cinzel</option>
+          <option value="Cormorant Garamond">Cormorant Garamond</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="corner">Coin</label>
+        <textarea id="corner" rows="2"></textarea>
+      </div>
+      <div class="field">
+        <label for="footer">Pied de page</label>
+        <input type="text" id="footer">
+      </div>
+      <label class="check"><input type="checkbox" id="safe"> Afficher les zones couvertes par Instagram</label>
+    </section>
+  </aside>
+
+  <main class="stage">
+    <div class="canvas-wrap" id="wrap">
+      <canvas id="cv"></canvas>
+      <div class="safe" id="safeTop"></div>
+      <div class="safe bottom" id="safeBottom"></div>
+    </div>
+    <div class="bar">
+      <span class="meta" id="meta"></span>
+      <div class="actions">
+        <button class="btn ghost" id="reset">Réinitialiser le texte</button>
+        <button class="btn primary" id="export">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Télécharger le PNG
+        </button>
+      </div>
+    </div>
+  </main>
+</div>
+<script>window.ASSETS = /*ASSETS*/;</script>
+<script>/*APP*/</script>
+</body>
+</html>
